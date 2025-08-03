@@ -1,0 +1,171 @@
+# Copyright (C) 2024 WowRevenue
+# This file is distributed under the GPLv3.
+msgid ""
+msgstr ""
+"Project-Id-Version: WowRevenue Pro 1.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/revenue-pro\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-12-03T09:42:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.7.1\n"
+"X-Domain: revenue-pro\n"
+
+#. Plugin Name of the plugin
+#: includes/class-revenue-pro-functions.php:10
+msgid "WowRevenue Pro"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://wordpress.org/plugins/revenue"
+msgstr ""
+
+#. Description of the plugin
+msgid "The Pro Version of WowRevenue - The most advanced WooCommerce plugin. Build powerful sales campaigns and deploy them on your online stores without limits."
+msgstr ""
+
+#. Author of the plugin
+msgid "WowRevenue"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://wowrevenue.com/"
+msgstr ""
+
+#: includes/campaigns/views/frequently-bought-together/floating.php:318
+#: includes/campaigns/views/frequently-bought-together/floating.php:398
+#: includes/campaigns/views/frequently-bought-together/inpage.php:316
+#: includes/campaigns/views/frequently-bought-together/inpage.php:396
+#: includes/campaigns/views/frequently-bought-together/popup.php:318
+#: includes/campaigns/views/frequently-bought-together/popup.php:399
+#: includes/campaigns/views/mix-match/floating.php:118
+#: includes/campaigns/views/mix-match/inpage.php:118
+#: includes/campaigns/views/mix-match/popup.php:115
+msgid "For <span class=\"revx-selected-product-count\"> %s</span> Items"
+msgstr ""
+
+#: includes/campaigns/views/frequently-bought-together/floating.php:388
+#: includes/campaigns/views/frequently-bought-together/inpage.php:386
+#: includes/campaigns/views/frequently-bought-together/popup.php:389
+msgid "Frequently Bought Together Heading"
+msgstr ""
+
+#: includes/campaigns/views/mix-match/floating.php:157
+#: includes/campaigns/views/mix-match/inpage.php:158
+#: includes/campaigns/views/mix-match/popup.php:157
+msgid "%s Items"
+msgstr ""
+
+#: includes/campaigns/views/mix-match/floating.php:295
+#: includes/campaigns/views/mix-match/inpage.php:257
+#: includes/campaigns/views/mix-match/inpage.php:311
+#: includes/campaigns/views/mix-match/popup.php:252
+#: includes/campaigns/views/mix-match/popup.php:306
+msgid "Add"
+msgstr ""
+
+#: includes/campaigns/views/mix-match/floating.php:374
+#: includes/campaigns/views/mix-match/floating.php:493
+#: includes/campaigns/views/mix-match/inpage.php:390
+#: includes/campaigns/views/mix-match/inpage.php:510
+#: includes/campaigns/views/mix-match/popup.php:382
+#: includes/campaigns/views/mix-match/popup.php:495
+msgid "Please add product to proceed"
+msgstr ""
+
+#: includes/class-revenue-pro-ajax.php:21
+msgid "You do not have sufficient permissions to activate plugins."
+msgstr ""
+
+#: includes/class-revenue-pro-ajax.php:35
+msgid "You do not have sufficient permissions to install plugins."
+msgstr ""
+
+#: includes/class-revenue-pro-ajax.php:79
+msgid "Plugin installation failed."
+msgstr ""
+
+#: includes/class-revenue-pro-notice.php:202
+msgid "Activate WowRevenue"
+msgstr ""
+
+#: includes/class-revenue-pro-notice.php:216
+#: includes/class-revenue-pro-notice.php:298
+msgid "Activating..."
+msgstr ""
+
+#: includes/class-revenue-pro-notice.php:272
+msgid "Install WowRevenue"
+msgstr ""
+
+#: includes/class-revenue-pro-notice.php:287
+msgid "Installing..."
+msgstr ""
+
+#: includes/class-revenue-pro.php:352
+msgid "Settings"
+msgstr ""
+
+#: includes/updater/EDD_SL_Plugin_Updater.php:263
+msgid "There is a new version of %1$s available. %2$sView version %3$s details%4$s."
+msgstr ""
+
+#: includes/updater/EDD_SL_Plugin_Updater.php:271
+msgid "There is a new version of %1$s available. %2$sView version %3$s details%4$s or %5$supdate now%6$s."
+msgstr ""
+
+#: includes/updater/EDD_SL_Plugin_Updater.php:515
+msgid "You do not have permission to install plugin updates"
+msgstr ""
+
+#: includes/updater/EDD_SL_Plugin_Updater.php:515
+msgid "Error"
+msgstr ""
+
+#: includes/updater/License.php:126
+#: includes/updater/License.php:156
+#: includes/updater/License.php:223
+#: includes/updater/License.php:253
+msgid "An error occurred, please try again."
+msgstr ""
+
+#: includes/updater/License.php:135
+#: includes/updater/License.php:232
+msgid "Your license key expired on %s."
+msgstr ""
+
+#: includes/updater/License.php:140
+#: includes/updater/License.php:237
+msgid "Your license key has been disabled."
+msgstr ""
+
+#: includes/updater/License.php:143
+#: includes/updater/License.php:240
+msgid "Invalid license."
+msgstr ""
+
+#: includes/updater/License.php:147
+#: includes/updater/License.php:244
+msgid "Your license is not active for this URL."
+msgstr ""
+
+#: includes/updater/License.php:150
+#: includes/updater/License.php:247
+msgid "This appears to be an invalid license key."
+msgstr ""
+
+#: includes/updater/License.php:153
+#: includes/updater/License.php:250
+msgid "Your license key has reached its activation limit."
+msgstr ""
+
+#: includes/updater/License.php:163
+msgid "License Activated!"
+msgstr ""
+
+#: includes/updater/License.php:260
+msgid "License Deactivated."
+msgstr ""
